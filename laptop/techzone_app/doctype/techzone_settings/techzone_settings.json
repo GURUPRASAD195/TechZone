@@ -1,0 +1,69 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-12 01:00:04.277756",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "price_variation_limit",
+  "enable_price_control",
+  "6_months_price",
+  "1_year_price",
+  "2_year_price"
+ ],
+ "fields": [
+  {
+   "fieldname": "price_variation_limit",
+   "fieldtype": "Percent",
+   "label": "Price Variation Limit"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_price_control",
+   "fieldtype": "Check",
+   "label": " Enable Price Control"
+  },
+  {
+   "fieldname": "6_months_price",
+   "fieldtype": "Currency",
+   "label": "6 Months Price"
+  },
+  {
+   "fieldname": "1_year_price",
+   "fieldtype": "Currency",
+   "label": "1 Year Price"
+  },
+  {
+   "fieldname": "2_year_price",
+   "fieldtype": "Currency",
+   "label": "2 Year Price"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-12 01:02:59.848539",
+ "modified_by": "Administrator",
+ "module": "TechZone app",
+ "name": "TechZone settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

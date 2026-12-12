@@ -262,3 +262,16 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+doctype_js = {
+    "Sales Invoice" : "public/sales_invoice.js"
+}
+
+doc_events = {
+    "Purchase Order" : {
+        "validate" : "laptop.techzone_app.Purchase_order.purchase_variation"
+    },
+    
+    "Payment Entry" : {
+        "on_submit" : "laptop.techzone_app.api.on_payment_entry_submit"
+    }
+}
